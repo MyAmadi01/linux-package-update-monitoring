@@ -9,6 +9,24 @@ from pathlib import Path
 OUTPUT_FILE = Path("data/package_updates.json")
 
 
+def get_timestamp():
+    return datetime.now(timezone.utc).isoformat()
+
+
+def refresh_apt():
+    result = subprocess.run(
+        ["sudo", "-n", "apt-get", "update"],
+        capture_output=True,
+        text=True,
+        timeout=300
+    )
+
+    if result.returncode != 0:
+        raise RuntimeError(
+            result.stderr.strip() or "APT refresh failed"
+        )
+
+
 def check_packages():
     result = subprocess.run(
         ["apt", "list", "--upgradable"],
@@ -18,7 +36,9 @@ def check_packages():
     )
 
     if result.returncode != 0:
-        raise RuntimeError(result.stderr.strip() or "APT check failed")
+        raise RuntimeError(
+            result.stderr.strip() or "APT check failed"
+        )
 
     packages = []
 
@@ -64,14 +84,20 @@ def check_packages():
 
 
 def main():
-    checked_at = datetime.now(timezone.utc).isoformat()
+    checked_at = get_timestamp()
 
     try:
+        print("Refreshing APT package information...", flush=True)
+
+        refresh_apt()
+
+        print("Checking available package updates...", flush=True)
+
         packages = check_packages()
 
         report = {
             "server": "codespaces-ubuntu",
-            "checked_at": checked_at,
+            "checked_at": get_timestamp(),
             "check_success": True,
             "pending_package_count": len(packages),
             "packages": packages,
@@ -81,7 +107,7 @@ def main():
     except Exception as error:
         report = {
             "server": "codespaces-ubuntu",
-            "checked_at": checked_at,
+            "checked_at": get_timestamp(),
             "check_success": False,
             "pending_package_count": None,
             "packages": [],

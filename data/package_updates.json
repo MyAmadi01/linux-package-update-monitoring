@@ -1,8 +1,8 @@
 {
     "server": "codespaces-ubuntu",
-    "checked_at": "2026-12-01T09:05:06.216543+00:00",
+    "checked_at": "2026-12-01T23:25:29.434766+00:00",
     "check_success": true,
-    "pending_package_count": 72,
+    "pending_package_count": 89,
     "packages": [
         {
             "name": "apt-transport-https",
@@ -56,6 +56,38 @@
             "name": "ca-certificates",
             "installed_version": "20260816ubuntu0.24.04.1",
             "available_version": "20261130ubuntu0.24.04.1",
+            "repository": "noble-updates,noble-security",
+            "security_repository": false,
+            "security_status": "ambiguous_repository"
+        },
+        {
+            "name": "git-man",
+            "installed_version": "1:2.43.0-1ubuntu7.4",
+            "available_version": "1:2.43.0-1ubuntu7.5",
+            "repository": "noble-updates,noble-security",
+            "security_repository": false,
+            "security_status": "ambiguous_repository"
+        },
+        {
+            "name": "git",
+            "installed_version": "1:2.43.0-1ubuntu7.4",
+            "available_version": "1:2.43.0-1ubuntu7.5",
+            "repository": "noble-updates,noble-security",
+            "security_repository": false,
+            "security_status": "ambiguous_repository"
+        },
+        {
+            "name": "icu-devtools",
+            "installed_version": "74.2-1ubuntu3.1",
+            "available_version": "74.2-1ubuntu3.2",
+            "repository": "noble-updates,noble-security",
+            "security_repository": false,
+            "security_status": "ambiguous_repository"
+        },
+        {
+            "name": "jq",
+            "installed_version": "1.7.1-3ubuntu0.24.04.2",
+            "available_version": "1.7.1-3ubuntu0.24.04.3",
             "repository": "noble-updates,noble-security",
             "security_repository": false,
             "security_status": "ambiguous_repository"
@@ -184,17 +216,17 @@
             "name": "libexpat1-dev",
             "installed_version": "2.6.1-2ubuntu0.6",
             "available_version": "2.6.1-2ubuntu0.8",
-            "repository": "noble-security",
-            "security_repository": true,
-            "security_status": "security_repository_only"
+            "repository": "noble-updates,noble-security",
+            "security_repository": false,
+            "security_status": "ambiguous_repository"
         },
         {
             "name": "libexpat1",
             "installed_version": "2.6.1-2ubuntu0.6",
             "available_version": "2.6.1-2ubuntu0.8",
-            "repository": "noble-security",
-            "security_repository": true,
-            "security_status": "security_repository_only"
+            "repository": "noble-updates,noble-security",
+            "security_repository": false,
+            "security_status": "ambiguous_repository"
         },
         {
             "name": "libgprofng0",
@@ -216,6 +248,30 @@
             "name": "libgstreamer1.0-0",
             "installed_version": "1.24.2-1ubuntu0.1",
             "available_version": "1.24.2-1ubuntu0.2",
+            "repository": "noble-updates,noble-security",
+            "security_repository": false,
+            "security_status": "ambiguous_repository"
+        },
+        {
+            "name": "libicu-dev",
+            "installed_version": "74.2-1ubuntu3.1",
+            "available_version": "74.2-1ubuntu3.2",
+            "repository": "noble-updates,noble-security",
+            "security_repository": false,
+            "security_status": "ambiguous_repository"
+        },
+        {
+            "name": "libicu74",
+            "installed_version": "74.2-1ubuntu3.1",
+            "available_version": "74.2-1ubuntu3.2",
+            "repository": "noble-updates,noble-security",
+            "security_repository": false,
+            "security_status": "ambiguous_repository"
+        },
+        {
+            "name": "libjq1",
+            "installed_version": "1.7.1-3ubuntu0.24.04.2",
+            "available_version": "1.7.1-3ubuntu0.24.04.3",
             "repository": "noble-updates,noble-security",
             "security_repository": false,
             "security_status": "ambiguous_repository"
@@ -317,20 +373,52 @@
             "security_status": "ambiguous_repository"
         },
         {
+            "name": "libpython3.12-dev",
+            "installed_version": "3.12.3-1ubuntu0.17",
+            "available_version": "3.12.3-1ubuntu0.18",
+            "repository": "noble-updates,noble-security",
+            "security_repository": false,
+            "security_status": "ambiguous_repository"
+        },
+        {
+            "name": "libpython3.12-minimal",
+            "installed_version": "3.12.3-1ubuntu0.17",
+            "available_version": "3.12.3-1ubuntu0.18",
+            "repository": "noble-updates,noble-security",
+            "security_repository": false,
+            "security_status": "ambiguous_repository"
+        },
+        {
+            "name": "libpython3.12-stdlib",
+            "installed_version": "3.12.3-1ubuntu0.17",
+            "available_version": "3.12.3-1ubuntu0.18",
+            "repository": "noble-updates,noble-security",
+            "security_repository": false,
+            "security_status": "ambiguous_repository"
+        },
+        {
+            "name": "libpython3.12t64",
+            "installed_version": "3.12.3-1ubuntu0.17",
+            "available_version": "3.12.3-1ubuntu0.18",
+            "repository": "noble-updates,noble-security",
+            "security_repository": false,
+            "security_status": "ambiguous_repository"
+        },
+        {
             "name": "libsasl2-2",
             "installed_version": "2.1.28+dfsg1-5ubuntu3.1",
             "available_version": "2.1.28+dfsg1-5ubuntu3.2",
-            "repository": "noble-security",
-            "security_repository": true,
-            "security_status": "security_repository_only"
+            "repository": "noble-updates,noble-security",
+            "security_repository": false,
+            "security_status": "ambiguous_repository"
         },
         {
             "name": "libsasl2-modules-db",
             "installed_version": "2.1.28+dfsg1-5ubuntu3.1",
             "available_version": "2.1.28+dfsg1-5ubuntu3.2",
-            "repository": "noble-security",
-            "security_repository": true,
-            "security_status": "security_repository_only"
+            "repository": "noble-updates,noble-security",
+            "security_repository": false,
+            "security_status": "ambiguous_repository"
         },
         {
             "name": "libsframe1",
@@ -363,6 +451,22 @@
             "repository": "noble-updates,noble-security",
             "security_repository": false,
             "security_status": "ambiguous_repository"
+        },
+        {
+            "name": "libssl-dev",
+            "installed_version": "3.0.13-0ubuntu3.16",
+            "available_version": "3.0.13-0ubuntu3.17",
+            "repository": "noble-updates",
+            "security_repository": false,
+            "security_status": "not_indicated"
+        },
+        {
+            "name": "libssl3t64",
+            "installed_version": "3.0.13-0ubuntu3.16",
+            "available_version": "3.0.13-0ubuntu3.17",
+            "repository": "noble-updates",
+            "security_repository": false,
+            "security_status": "not_indicated"
         },
         {
             "name": "libsystemd-shared",
@@ -485,6 +589,14 @@
             "security_status": "not_indicated"
         },
         {
+            "name": "openssl",
+            "installed_version": "3.0.13-0ubuntu3.16",
+            "available_version": "3.0.13-0ubuntu3.17",
+            "repository": "noble-updates",
+            "security_repository": false,
+            "security_status": "not_indicated"
+        },
+        {
             "name": "perl-base",
             "installed_version": "5.38.2-3.2ubuntu0.6",
             "available_version": "5.38.2-3.2ubuntu0.7",
@@ -520,6 +632,30 @@
             "name": "python3-oauthlib",
             "installed_version": "3.2.2-1",
             "available_version": "3.2.2-1ubuntu0.1",
+            "repository": "noble-updates,noble-security",
+            "security_repository": false,
+            "security_status": "ambiguous_repository"
+        },
+        {
+            "name": "python3.12-dev",
+            "installed_version": "3.12.3-1ubuntu0.17",
+            "available_version": "3.12.3-1ubuntu0.18",
+            "repository": "noble-updates,noble-security",
+            "security_repository": false,
+            "security_status": "ambiguous_repository"
+        },
+        {
+            "name": "python3.12-minimal",
+            "installed_version": "3.12.3-1ubuntu0.17",
+            "available_version": "3.12.3-1ubuntu0.18",
+            "repository": "noble-updates,noble-security",
+            "security_repository": false,
+            "security_status": "ambiguous_repository"
+        },
+        {
+            "name": "python3.12",
+            "installed_version": "3.12.3-1ubuntu0.17",
+            "available_version": "3.12.3-1ubuntu0.18",
             "repository": "noble-updates,noble-security",
             "security_repository": false,
             "security_status": "ambiguous_repository"
@@ -576,9 +712,9 @@
             "name": "zip",
             "installed_version": "3.0-13ubuntu0.2",
             "available_version": "3.0-13ubuntu0.3",
-            "repository": "noble-security",
-            "security_repository": true,
-            "security_status": "security_repository_only"
+            "repository": "noble-updates,noble-security",
+            "security_repository": false,
+            "security_status": "ambiguous_repository"
         }
     ],
     "error": null
