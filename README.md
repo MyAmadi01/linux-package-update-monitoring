@@ -41,3 +41,4 @@ apt list --upgradable
 **Result:** Package-update detection was successfully verified. No packages were installed or upgraded.
 
 **Evidence:** `screenshots/02-pending-package-updates.png`
+![Screenshot 2 - Pending package updates](screenshots/02-pending-package-updates.png)
