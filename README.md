@@ -19,3 +19,25 @@ Automated Linux package update monitoring with Prometheus and Grafana.
 ### Screenshot — Ubuntu Environment Verification
 
 ![Ubuntu Environment Verification](screenshots/01-ubuntu-environment.png)
+### Problem 2: Detecting Pending Linux Package Updates
+
+**Problem:** System administrators need a reliable way to identify outdated Linux packages without manually checking each server.
+
+**Solution:** I used Ubuntu's APT package manager to refresh package metadata and identify packages with available updates.
+
+Commands used:
+
+```bash
+sudo apt-get update
+apt list --upgradable
+```
+
+**Findings:**
+- APT successfully retrieved package information.
+- Multiple packages were identified as upgradable.
+- Installed and available package versions were displayed.
+- Security repository information was present in the package sources.
+
+**Result:** Package-update detection was successfully verified. No packages were installed or upgraded.
+
+**Evidence:** `screenshots/02-pending-package-updates.png`
