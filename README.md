@@ -42,3 +42,5 @@ apt list --upgradable
 
 **Evidence:** `screenshots/02-pending-package-updates.png`
 ![Screenshot 2 - Pending package updates](screenshots/02-pending-package-updates.png)
+![Screenshot 3A - Collector Summary](screenshots/03a-collector-summary.png)
+![Screenshot 3B - Collector Package Details](screenshots/03b-collector-package-details.png)

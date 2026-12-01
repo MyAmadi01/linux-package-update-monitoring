@@ -1,0 +1,585 @@
+{
+    "server": "codespaces-ubuntu",
+    "checked_at": "2026-12-01T09:05:06.216543+00:00",
+    "check_success": true,
+    "pending_package_count": 72,
+    "packages": [
+        {
+            "name": "apt-transport-https",
+            "installed_version": "2.8.3",
+            "available_version": "2.8.4ubuntu0.1",
+            "repository": "noble-updates,noble-security",
+            "security_repository": false,
+            "security_status": "ambiguous_repository"
+        },
+        {
+            "name": "apt-utils",
+            "installed_version": "2.8.3",
+            "available_version": "2.8.4ubuntu0.1",
+            "repository": "noble-updates,noble-security",
+            "security_repository": false,
+            "security_status": "ambiguous_repository"
+        },
+        {
+            "name": "apt",
+            "installed_version": "2.8.3",
+            "available_version": "2.8.4ubuntu0.1",
+            "repository": "noble-updates,noble-security",
+            "security_repository": false,
+            "security_status": "ambiguous_repository"
+        },
+        {
+            "name": "binutils-common",
+            "installed_version": "2.42-4ubuntu2.10",
+            "available_version": "2.42-4ubuntu2.11",
+            "repository": "noble-updates,noble-security",
+            "security_repository": false,
+            "security_status": "ambiguous_repository"
+        },
+        {
+            "name": "binutils-x86-64-linux-gnu",
+            "installed_version": "2.42-4ubuntu2.10",
+            "available_version": "2.42-4ubuntu2.11",
+            "repository": "noble-updates,noble-security",
+            "security_repository": false,
+            "security_status": "ambiguous_repository"
+        },
+        {
+            "name": "binutils",
+            "installed_version": "2.42-4ubuntu2.10",
+            "available_version": "2.42-4ubuntu2.11",
+            "repository": "noble-updates,noble-security",
+            "security_repository": false,
+            "security_status": "ambiguous_repository"
+        },
+        {
+            "name": "ca-certificates",
+            "installed_version": "20260816ubuntu0.24.04.1",
+            "available_version": "20261130ubuntu0.24.04.1",
+            "repository": "noble-updates,noble-security",
+            "security_repository": false,
+            "security_status": "ambiguous_repository"
+        },
+        {
+            "name": "libapt-pkg6.0t64",
+            "installed_version": "2.8.3",
+            "available_version": "2.8.4ubuntu0.1",
+            "repository": "noble-updates,noble-security",
+            "security_repository": false,
+            "security_status": "ambiguous_repository"
+        },
+        {
+            "name": "libbinutils",
+            "installed_version": "2.42-4ubuntu2.10",
+            "available_version": "2.42-4ubuntu2.11",
+            "repository": "noble-updates,noble-security",
+            "security_repository": false,
+            "security_status": "ambiguous_repository"
+        },
+        {
+            "name": "libc-bin",
+            "installed_version": "2.39-0ubuntu8.9",
+            "available_version": "2.39-0ubuntu8.12",
+            "repository": "noble-updates,noble-security",
+            "security_repository": false,
+            "security_status": "ambiguous_repository"
+        },
+        {
+            "name": "libc-dev-bin",
+            "installed_version": "2.39-0ubuntu8.9",
+            "available_version": "2.39-0ubuntu8.12",
+            "repository": "noble-updates,noble-security",
+            "security_repository": false,
+            "security_status": "ambiguous_repository"
+        },
+        {
+            "name": "libc6-dbg",
+            "installed_version": "2.39-0ubuntu8.9",
+            "available_version": "2.39-0ubuntu8.12",
+            "repository": "noble-updates,noble-security",
+            "security_repository": false,
+            "security_status": "ambiguous_repository"
+        },
+        {
+            "name": "libc6-dev",
+            "installed_version": "2.39-0ubuntu8.9",
+            "available_version": "2.39-0ubuntu8.12",
+            "repository": "noble-updates,noble-security",
+            "security_repository": false,
+            "security_status": "ambiguous_repository"
+        },
+        {
+            "name": "libc6-i386",
+            "installed_version": "2.39-0ubuntu8.9",
+            "available_version": "2.39-0ubuntu8.12",
+            "repository": "noble-updates,noble-security",
+            "security_repository": false,
+            "security_status": "ambiguous_repository"
+        },
+        {
+            "name": "libc6",
+            "installed_version": "2.39-0ubuntu8.9",
+            "available_version": "2.39-0ubuntu8.12",
+            "repository": "noble-updates,noble-security",
+            "security_repository": false,
+            "security_status": "ambiguous_repository"
+        },
+        {
+            "name": "libctf-nobfd0",
+            "installed_version": "2.42-4ubuntu2.10",
+            "available_version": "2.42-4ubuntu2.11",
+            "repository": "noble-updates,noble-security",
+            "security_repository": false,
+            "security_status": "ambiguous_repository"
+        },
+        {
+            "name": "libctf0",
+            "installed_version": "2.42-4ubuntu2.10",
+            "available_version": "2.42-4ubuntu2.11",
+            "repository": "noble-updates,noble-security",
+            "security_repository": false,
+            "security_status": "ambiguous_repository"
+        },
+        {
+            "name": "libdebuginfod-common",
+            "installed_version": "0.190-1.1ubuntu0.1",
+            "available_version": "0.190-1.1ubuntu0.2",
+            "repository": "noble-updates,noble-security",
+            "security_repository": false,
+            "security_status": "ambiguous_repository"
+        },
+        {
+            "name": "libdebuginfod1t64",
+            "installed_version": "0.190-1.1ubuntu0.1",
+            "available_version": "0.190-1.1ubuntu0.2",
+            "repository": "noble-updates,noble-security",
+            "security_repository": false,
+            "security_status": "ambiguous_repository"
+        },
+        {
+            "name": "libdw1t64",
+            "installed_version": "0.190-1.1ubuntu0.1",
+            "available_version": "0.190-1.1ubuntu0.2",
+            "repository": "noble-updates,noble-security",
+            "security_repository": false,
+            "security_status": "ambiguous_repository"
+        },
+        {
+            "name": "libelf1t64",
+            "installed_version": "0.190-1.1ubuntu0.1",
+            "available_version": "0.190-1.1ubuntu0.2",
+            "repository": "noble-updates,noble-security",
+            "security_repository": false,
+            "security_status": "ambiguous_repository"
+        },
+        {
+            "name": "libevent-2.1-7t64",
+            "installed_version": "2.1.12-stable-9ubuntu2.2",
+            "available_version": "2.1.12-stable-9ubuntu2.3",
+            "repository": "noble-updates,noble-security",
+            "security_repository": false,
+            "security_status": "ambiguous_repository"
+        },
+        {
+            "name": "libexpat1-dev",
+            "installed_version": "2.6.1-2ubuntu0.6",
+            "available_version": "2.6.1-2ubuntu0.8",
+            "repository": "noble-security",
+            "security_repository": true,
+            "security_status": "security_repository_only"
+        },
+        {
+            "name": "libexpat1",
+            "installed_version": "2.6.1-2ubuntu0.6",
+            "available_version": "2.6.1-2ubuntu0.8",
+            "repository": "noble-security",
+            "security_repository": true,
+            "security_status": "security_repository_only"
+        },
+        {
+            "name": "libgprofng0",
+            "installed_version": "2.42-4ubuntu2.10",
+            "available_version": "2.42-4ubuntu2.11",
+            "repository": "noble-updates,noble-security",
+            "security_repository": false,
+            "security_status": "ambiguous_repository"
+        },
+        {
+            "name": "libgssapi-krb5-2",
+            "installed_version": "1.20.1-6ubuntu2.10",
+            "available_version": "1.20.1-6ubuntu2.12",
+            "repository": "noble-updates,noble-security",
+            "security_repository": false,
+            "security_status": "ambiguous_repository"
+        },
+        {
+            "name": "libgstreamer1.0-0",
+            "installed_version": "1.24.2-1ubuntu0.1",
+            "available_version": "1.24.2-1ubuntu0.2",
+            "repository": "noble-updates,noble-security",
+            "security_repository": false,
+            "security_status": "ambiguous_repository"
+        },
+        {
+            "name": "libk5crypto3",
+            "installed_version": "1.20.1-6ubuntu2.10",
+            "available_version": "1.20.1-6ubuntu2.12",
+            "repository": "noble-updates,noble-security",
+            "security_repository": false,
+            "security_status": "ambiguous_repository"
+        },
+        {
+            "name": "libkrb5-3",
+            "installed_version": "1.20.1-6ubuntu2.10",
+            "available_version": "1.20.1-6ubuntu2.12",
+            "repository": "noble-updates,noble-security",
+            "security_repository": false,
+            "security_status": "ambiguous_repository"
+        },
+        {
+            "name": "libkrb5support0",
+            "installed_version": "1.20.1-6ubuntu2.10",
+            "available_version": "1.20.1-6ubuntu2.12",
+            "repository": "noble-updates,noble-security",
+            "security_repository": false,
+            "security_status": "ambiguous_repository"
+        },
+        {
+            "name": "libmysqlclient-dev",
+            "installed_version": "8.0.46-0ubuntu0.24.04.4",
+            "available_version": "8.0.46-0ubuntu0.24.04.5",
+            "repository": "noble-updates,noble-security",
+            "security_repository": false,
+            "security_status": "ambiguous_repository"
+        },
+        {
+            "name": "libmysqlclient21",
+            "installed_version": "8.0.46-0ubuntu0.24.04.4",
+            "available_version": "8.0.46-0ubuntu0.24.04.5",
+            "repository": "noble-updates,noble-security",
+            "security_repository": false,
+            "security_status": "ambiguous_repository"
+        },
+        {
+            "name": "libpam-systemd",
+            "installed_version": "255.4-1ubuntu8.18",
+            "available_version": "255.4-1ubuntu8.19",
+            "repository": "noble-updates",
+            "security_repository": false,
+            "security_status": "not_indicated"
+        },
+        {
+            "name": "libpcre2-16-0",
+            "installed_version": "10.42-4ubuntu2.1",
+            "available_version": "10.42-4ubuntu2.2",
+            "repository": "noble-updates,noble-security",
+            "security_repository": false,
+            "security_status": "ambiguous_repository"
+        },
+        {
+            "name": "libpcre2-32-0",
+            "installed_version": "10.42-4ubuntu2.1",
+            "available_version": "10.42-4ubuntu2.2",
+            "repository": "noble-updates,noble-security",
+            "security_repository": false,
+            "security_status": "ambiguous_repository"
+        },
+        {
+            "name": "libpcre2-8-0",
+            "installed_version": "10.42-4ubuntu2.1",
+            "available_version": "10.42-4ubuntu2.2",
+            "repository": "noble-updates,noble-security",
+            "security_repository": false,
+            "security_status": "ambiguous_repository"
+        },
+        {
+            "name": "libpcre2-dev",
+            "installed_version": "10.42-4ubuntu2.1",
+            "available_version": "10.42-4ubuntu2.2",
+            "repository": "noble-updates,noble-security",
+            "security_repository": false,
+            "security_status": "ambiguous_repository"
+        },
+        {
+            "name": "libpcre2-posix3",
+            "installed_version": "10.42-4ubuntu2.1",
+            "available_version": "10.42-4ubuntu2.2",
+            "repository": "noble-updates,noble-security",
+            "security_repository": false,
+            "security_status": "ambiguous_repository"
+        },
+        {
+            "name": "libperl5.38t64",
+            "installed_version": "5.38.2-3.2ubuntu0.6",
+            "available_version": "5.38.2-3.2ubuntu0.7",
+            "repository": "noble-updates,noble-security",
+            "security_repository": false,
+            "security_status": "ambiguous_repository"
+        },
+        {
+            "name": "libsasl2-2",
+            "installed_version": "2.1.28+dfsg1-5ubuntu3.1",
+            "available_version": "2.1.28+dfsg1-5ubuntu3.2",
+            "repository": "noble-security",
+            "security_repository": true,
+            "security_status": "security_repository_only"
+        },
+        {
+            "name": "libsasl2-modules-db",
+            "installed_version": "2.1.28+dfsg1-5ubuntu3.1",
+            "available_version": "2.1.28+dfsg1-5ubuntu3.2",
+            "repository": "noble-security",
+            "security_repository": true,
+            "security_status": "security_repository_only"
+        },
+        {
+            "name": "libsframe1",
+            "installed_version": "2.42-4ubuntu2.10",
+            "available_version": "2.42-4ubuntu2.11",
+            "repository": "noble-updates,noble-security",
+            "security_repository": false,
+            "security_status": "ambiguous_repository"
+        },
+        {
+            "name": "libsqlite3-0",
+            "installed_version": "3.45.1-1ubuntu2.8",
+            "available_version": "3.45.1-1ubuntu2.11",
+            "repository": "noble-updates",
+            "security_repository": false,
+            "security_status": "not_indicated"
+        },
+        {
+            "name": "libsqlite3-dev",
+            "installed_version": "3.45.1-1ubuntu2.8",
+            "available_version": "3.45.1-1ubuntu2.11",
+            "repository": "noble-updates",
+            "security_repository": false,
+            "security_status": "not_indicated"
+        },
+        {
+            "name": "libssh-4",
+            "installed_version": "0.10.6-2ubuntu0.5",
+            "available_version": "0.10.6-2ubuntu0.6",
+            "repository": "noble-updates,noble-security",
+            "security_repository": false,
+            "security_status": "ambiguous_repository"
+        },
+        {
+            "name": "libsystemd-shared",
+            "installed_version": "255.4-1ubuntu8.18",
+            "available_version": "255.4-1ubuntu8.19",
+            "repository": "noble-updates",
+            "security_repository": false,
+            "security_status": "not_indicated"
+        },
+        {
+            "name": "libsystemd0",
+            "installed_version": "255.4-1ubuntu8.18",
+            "available_version": "255.4-1ubuntu8.19",
+            "repository": "noble-updates",
+            "security_repository": false,
+            "security_status": "not_indicated"
+        },
+        {
+            "name": "libtiff6",
+            "installed_version": "4.5.1+git230720-4ubuntu2.5",
+            "available_version": "4.5.1+git230720-4ubuntu2.6",
+            "repository": "noble-updates,noble-security",
+            "security_repository": false,
+            "security_status": "ambiguous_repository"
+        },
+        {
+            "name": "libudev1",
+            "installed_version": "255.4-1ubuntu8.18",
+            "available_version": "255.4-1ubuntu8.19",
+            "repository": "noble-updates",
+            "security_repository": false,
+            "security_status": "not_indicated"
+        },
+        {
+            "name": "libxrender-dev",
+            "installed_version": "1:0.9.10-1.1build1",
+            "available_version": "1:0.9.10-1.1ubuntu0.1",
+            "repository": "noble-updates,noble-security",
+            "security_repository": false,
+            "security_status": "ambiguous_repository"
+        },
+        {
+            "name": "libxrender1",
+            "installed_version": "1:0.9.10-1.1build1",
+            "available_version": "1:0.9.10-1.1ubuntu0.1",
+            "repository": "noble-updates,noble-security",
+            "security_repository": false,
+            "security_status": "ambiguous_repository"
+        },
+        {
+            "name": "linux-libc-dev",
+            "installed_version": "6.8.0-147.147",
+            "available_version": "6.8.0-151.151",
+            "repository": "noble-updates,noble-security",
+            "security_repository": false,
+            "security_status": "ambiguous_repository"
+        },
+        {
+            "name": "locales",
+            "installed_version": "2.39-0ubuntu8.9",
+            "available_version": "2.39-0ubuntu8.12",
+            "repository": "noble-updates,noble-security",
+            "security_repository": false,
+            "security_status": "ambiguous_repository"
+        },
+        {
+            "name": "moby-buildx",
+            "installed_version": "0.38.1-ubuntu24.04u2",
+            "available_version": "0.39.1-ubuntu24.04u1",
+            "repository": "noble",
+            "security_repository": false,
+            "security_status": "not_indicated"
+        },
+        {
+            "name": "moby-cli",
+            "installed_version": "29.9.2-ubuntu24.04u2",
+            "available_version": "29.10.1-ubuntu24.04u1",
+            "repository": "noble",
+            "security_repository": false,
+            "security_status": "not_indicated"
+        },
+        {
+            "name": "moby-compose",
+            "installed_version": "5.6.1-ubuntu24.04u2",
+            "available_version": "5.8.0-ubuntu24.04u1",
+            "repository": "noble",
+            "security_repository": false,
+            "security_status": "not_indicated"
+        },
+        {
+            "name": "moby-containerd",
+            "installed_version": "2.4.2-ubuntu24.04u4",
+            "available_version": "2.4.2-ubuntu24.04u6",
+            "repository": "noble",
+            "security_repository": false,
+            "security_status": "not_indicated"
+        },
+        {
+            "name": "moby-engine",
+            "installed_version": "29.9.2-ubuntu24.04u2",
+            "available_version": "29.10.1-ubuntu24.04u1",
+            "repository": "noble",
+            "security_repository": false,
+            "security_status": "not_indicated"
+        },
+        {
+            "name": "moby-runc",
+            "installed_version": "1.5.2-ubuntu24.04u15",
+            "available_version": "1.5.3-ubuntu24.04u2",
+            "repository": "noble",
+            "security_repository": false,
+            "security_status": "not_indicated"
+        },
+        {
+            "name": "moby-tini",
+            "installed_version": "0.19.0-ubuntu24.04u3",
+            "available_version": "0.19.0-ubuntu24.04u4",
+            "repository": "noble",
+            "security_repository": false,
+            "security_status": "not_indicated"
+        },
+        {
+            "name": "perl-base",
+            "installed_version": "5.38.2-3.2ubuntu0.6",
+            "available_version": "5.38.2-3.2ubuntu0.7",
+            "repository": "noble-updates,noble-security",
+            "security_repository": false,
+            "security_status": "ambiguous_repository"
+        },
+        {
+            "name": "perl-modules-5.38",
+            "installed_version": "5.38.2-3.2ubuntu0.6",
+            "available_version": "5.38.2-3.2ubuntu0.7",
+            "repository": "noble-updates,noble-security",
+            "security_repository": false,
+            "security_status": "ambiguous_repository"
+        },
+        {
+            "name": "perl",
+            "installed_version": "5.38.2-3.2ubuntu0.6",
+            "available_version": "5.38.2-3.2ubuntu0.7",
+            "repository": "noble-updates,noble-security",
+            "security_repository": false,
+            "security_status": "ambiguous_repository"
+        },
+        {
+            "name": "python3-jwt",
+            "installed_version": "2.7.0-1ubuntu0.4",
+            "available_version": "2.7.0-1ubuntu0.6",
+            "repository": "noble-updates,noble-security",
+            "security_repository": false,
+            "security_status": "ambiguous_repository"
+        },
+        {
+            "name": "python3-oauthlib",
+            "installed_version": "3.2.2-1",
+            "available_version": "3.2.2-1ubuntu0.1",
+            "repository": "noble-updates,noble-security",
+            "security_repository": false,
+            "security_status": "ambiguous_repository"
+        },
+        {
+            "name": "rsync",
+            "installed_version": "3.2.7-1ubuntu1.5",
+            "available_version": "3.2.8-0ubuntu0.24.04.1",
+            "repository": "noble-updates,noble-security",
+            "security_repository": false,
+            "security_status": "ambiguous_repository"
+        },
+        {
+            "name": "sqlite3",
+            "installed_version": "3.45.1-1ubuntu2.8",
+            "available_version": "3.45.1-1ubuntu2.11",
+            "repository": "noble-updates",
+            "security_repository": false,
+            "security_status": "not_indicated"
+        },
+        {
+            "name": "systemd-dev",
+            "installed_version": "255.4-1ubuntu8.18",
+            "available_version": "255.4-1ubuntu8.19",
+            "repository": "noble-updates",
+            "security_repository": false,
+            "security_status": "not_indicated"
+        },
+        {
+            "name": "systemd-sysv",
+            "installed_version": "255.4-1ubuntu8.18",
+            "available_version": "255.4-1ubuntu8.19",
+            "repository": "noble-updates",
+            "security_repository": false,
+            "security_status": "not_indicated"
+        },
+        {
+            "name": "systemd",
+            "installed_version": "255.4-1ubuntu8.18",
+            "available_version": "255.4-1ubuntu8.19",
+            "repository": "noble-updates",
+            "security_repository": false,
+            "security_status": "not_indicated"
+        },
+        {
+            "name": "tzdata",
+            "installed_version": "2026e-0ubuntu0.24.04.1",
+            "available_version": "2026f-0ubuntu0.24.04.1",
+            "repository": "noble-updates,noble-security",
+            "security_repository": false,
+            "security_status": "ambiguous_repository"
+        },
+        {
+            "name": "zip",
+            "installed_version": "3.0-13ubuntu0.2",
+            "available_version": "3.0-13ubuntu0.3",
+            "repository": "noble-security",
+            "security_repository": true,
+            "security_status": "security_repository_only"
+        }
+    ],
+    "error": null
+}
